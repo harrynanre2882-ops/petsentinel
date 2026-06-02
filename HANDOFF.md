@@ -1,117 +1,94 @@
 # 📦 PetSentinel Store — Handoff
 
-A complete, premium pet-tech store built as real working HTML/CSS/JS. Open it in any browser — **no signup, no Shopify needed to preview.**
+Premium static storefront for **PetSentinel — GPS Wireless Dog Fence Collar**.
+Ivory + forest-green outdoor theme · foggy-blend hero · mobile-first · plain HTML/CSS/JS.
 
 ---
 
-## 1. 🔗 Store preview link (how to open it)
+## 1. 🌐 Public preview (share this with ChatGPT / anyone)
+**Live site:** https://harrynanre2882-ops.github.io/petsentinel/
+**GitHub repo:** https://github.com/harrynanre2882-ops/petsentinel
 
-It's on your computer at: `C:\Users\harma\petsentinel\`
+This is a real public URL — works on any device, and ChatGPT can read it.
+**Every time you `git push`, GitHub Pages redeploys automatically (~1 min).**
 
-**To view it, just double-click `index.html`** — it opens in your browser and everything works (menu, bundle selector, FAQ, add-to-cart popup, mobile sticky bar).
-
-**To view it on your phone (recommended — it's mobile-first):**
-Open a terminal in the `petsentinel` folder and run one of these, then open the link it gives you:
+## 2. 💻 Run locally
+```bash
+cd C:\Users\harma\petsentinel
+python -m http.server 3000
+# open http://localhost:3000
 ```
-npx serve            (if you have Node)
-python -m http.server 8000   →  then visit http://localhost:8000
+⚠️ `localhost` only works on YOUR computer — not shareable with ChatGPT. Use the GitHub Pages link above for sharing.
+
+## 3. 🔁 Continue work from another computer
+```bash
+git clone https://github.com/harrynanre2882-ops/petsentinel.git
+cd petsentinel
+# edit files...
+git add -A
+git commit -m "your change"
+git push
+# Pages auto-updates in ~1 minute
+```
+(You'll sign in to GitHub once when prompted.)
+
+## 4. 📄 Files & pages
+```
+index.html            Home (foggy hero, trust card, story, 5-step, 6 benefits, comparison, offer, reviews, 10-Q FAQ, CTA)
+product.html          Product page (gallery, buying box, responsible-training note, sticky mobile ATC)
+about.html  contact.html  faq.html  track-order.html
+shipping-policy.html  return-policy.html  privacy-policy.html  terms.html
+assets/css/styles.css   green outdoor design system + foggy hero + scene art
+assets/js/main.js        nav, bundles, FAQ, cart, sticky ATC, reveal
+CREATIVE-ASSETS.md       6 image prompts + replacement guide
 ```
 
-**To put it online with a real link (free):** drag the `petsentinel` folder onto [app.netlify.com/drop](https://app.netlify.com/drop) or deploy via **Vercel** (same as your other apps) — you'll get a shareable URL in ~30 seconds.
+## 5. 🆕 Sections added/updated this round
+- Foggy-blend **hero** (ivory → grass feather), finished dog-on-grass scene with wireless boundary ring + map pin
+- Floating **trust card** (5 items) overlapping the hero
+- **Story** section with dog-near-gate scene + "freedom" link
+- **5-step** How It Works with arrow connectors
+- **6 benefit** cards (new copy) · **8-row** comparison (incl. "good for larger yard areas")
+- **Offer** with $149→$99, 3 bundles, shipping-time placeholder
+- **Reviews** (sample, no fake "verified" labels) · **10-question FAQ**
+- **Responsible training note** on product page
+- New **green outdoor palette**, **shield logo**, **Fraunces** display font, **Safer Yards. Happier Dogs.** tagline
+
+## 6. 🖼️ What's a placeholder (replace before launch)
+All product/lifestyle imagery is **finished-looking SVG illustration art** (clearly tagged "Sample visual" in-corner) — NOT blank boxes, but NOT real photos. Replace:
+1. Hero dog-on-grass photo (with boundary overlay)
+2. Collar product photos (studio) — get from supplier
+3. Dog-near-gate lifestyle
+4. Owner-setting-boundary lifestyle
+5. Product box/package
+6. Real customer dog photos in reviews
+→ Copy-paste AI prompts are in **CREATIVE-ASSETS.md**.
+
+## 7. ⚖️ Claims needing supplier confirmation
+- **Range** — exact boundary distance (currently "adjustable outdoor boundary range")
+- **Waterproofing** — exact IP rating (currently "designed for outdoor use, may vary by model")
+- **Dog size/fit** — neck size + weight range
+- **Multi-dog** — additional-collar compatibility
+- **Battery life** — runtime per charge
+- **Shipping time** — supplier dispatch + delivery window
+- **Correction modes** — confirm which modes the actual model has
+> The copy is already written conservatively so nothing over-claims until you confirm.
+
+## 8. ⚠️ What still looks weak vs a real Shopify theme
+- **No real checkout/cart** — buttons are visual demos (needs Shopify or Stripe/Snipcart)
+- **Illustrated placeholders** instead of photography (biggest visual gap — real photos will lift it a lot)
+- **No reviews app** — static sample reviews vs Judge.me/Loox with real photos
+- **No live trust signals** — real order count, "as seen in", press, UGC video
+- **No upsells/cross-sell, email capture, or analytics** wired in
+
+## 9. ✅ Fix before running Meta ads
+1. Replace placeholder images with **real photos + a demo video** (the video is the #1 ad asset)
+2. Connect a **real checkout** (Shopify recommended) + test a live order
+3. Add **Meta Pixel + TikTok Pixel** (required to optimize ads)
+4. Import **real reviews** (Judge.me) — remove "sample reviews" note
+5. Confirm all **supplier specs** (section 7) and finalize the **4 policy pages** (currently placeholder legal text)
+6. Lock **supplier + shipping times**; add an email/abandoned-cart tool
+7. Add a **custom domain** (e.g. petsentinel.com) for trust
 
 ---
-
-## 2. 📄 Files created
-
-```
-petsentinel/
-├── index.html            ← Homepage (all 14 sections)
-├── product.html          ← Product page (gallery, bundles, sticky mobile ATC)
-├── about.html            ← About Us
-├── contact.html          ← Contact + form
-├── faq.html              ← Full FAQ page
-├── track-order.html      ← Track Order page
-├── shipping-policy.html  ← Policy
-├── return-policy.html    ← Policy
-├── privacy-policy.html   ← Policy
-├── terms.html            ← Policy
-├── assets/
-│   ├── css/styles.css     ← All design (brand colors, fonts, layout, animations)
-│   └── js/main.js         ← All interactions (menu, bundles, FAQ, cart, sticky bar)
-├── CREATIVE-ASSETS.md     ← 8 image prompts + where each goes
-└── HANDOFF.md             ← This file
-```
-
-**What's already done & working:**
-- ✅ Apple/Tesla-clean premium design, your exact brand colors & Manrope font
-- ✅ Fully mobile-first + sticky Add-to-Cart bar on phones
-- ✅ All 14 homepage sections, comparison table, bundles, reviews, FAQ accordion
-- ✅ Live-map hero mockup built in pure code (looks premium even before real photos)
-- ✅ No countdown timers, no cheap icons — clean by design (as you asked)
-- ✅ Scroll animations, hover states, working bundle price switching
-
----
-
-## 3. 🔌 What still needs to be connected
-
-This is a **front-end design** (the look + feel). To take real orders it needs a commerce backend. Two paths:
-
-**Path A — Port into Shopify (recommended for selling):**
-The buttons (Add to Cart / Buy Now) are visual demos right now. On Shopify, real checkout, payments, and order emails are handled for you. We'd rebuild these exact sections in your Shrine theme OR use this as the design blueprint.
-
-**Path B — Keep this site + add checkout:**
-Host as-is and connect a checkout (Shopify Buy Button, Snipcart, or Stripe Payment Links). Cheaper, but you manage more yourself.
-
-**Still to wire up either way:**
-- 🛒 Real cart + checkout + payment processing
-- 📧 Order confirmation / shipping emails
-- 🔢 Real "Track Order" lookup (currently a demo form)
-- 📨 Contact form → your inbox (currently a demo)
-- 📊 Analytics (Meta Pixel, Google Analytics, TikTok Pixel) for ads
-
----
-
-## 4. 🖼️ Images you need to replace
-
-Every image is currently a **clean placeholder** with a label telling you what goes there. See **CREATIVE-ASSETS.md** for copy-paste AI image prompts. Priority order:
-
-1. **Hero dog photo** (biggest impact)
-2. **Product photos** (the actual GPS tracker — get these from your supplier!)
-3. **Product-on-collar** close-up
-4. **App / map screenshot** (real one if your supplier provides it)
-5. Lifestyle shots (running dog, family, night safety)
-6. **Real customer dog photos** in reviews (swap the gray circles)
-
-> ⚠️ Reviews are **placeholder text** right now. Before launch, either mark them clearly as illustrative or replace with **real reviews** (e.g. via Judge.me, which you already use on Toddle Tree). Don't claim "verified buyer" on fake reviews once you're live.
-
----
-
-## 5. ⚙️ Apps & settings needed before launch
-
-**Must-have:**
-- 💳 **Payment provider** — Shopify Payments / Stripe / PayPal
-- ⭐ **Judge.me** (reviews) — you already have it; import/collect real ones
-- 📦 **DSers or AutoDS** — connect your AliExpress/CJ supplier for auto-fulfillment
-- 📊 **Meta Pixel + TikTok Pixel** — required to run and optimize ads
-- 📧 **Email tool** (Klaviyo / Shopify Email) — abandoned-cart + order emails
-
-**Nice-to-have:**
-- 🔁 **Vitals** (all-in-one: upsells, bundles, trust badges) — great value
-- 🌍 A custom domain (e.g. `petsentinel.com` — check availability)
-- 🛡️ Trust/legal: finalize the 4 policy pages (currently placeholder legal text — get them reviewed)
-
-**Before you spend on ads, confirm:**
-1. Supplier locked + real shipping times known
-2. Real product photos/video in place
-3. Checkout tested with a real test order
-4. Pixels firing (use Meta Pixel Helper)
-5. Policies finalized
-
----
-
-## 🚀 Suggested next steps
-1. **Open `index.html`** and click around — tell me what to change (colors, copy, layout).
-2. I'll refine the design based on your feedback.
-3. When you love it → we **source the supplier** (real photos + cost/margin) and **port it into Shopify** so it can take orders.
-
-**Brand:** PetSentinel · **Tagline:** Know Where They Are. Protect What Matters.
+**Brand:** PetSentinel · **Tagline:** Safer Yards. Happier Dogs.
