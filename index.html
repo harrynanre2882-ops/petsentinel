@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PetSentinel — GPS Wireless Dog Fence Collar | No Digging, No Wires</title>
+<meta name="description" content="PetSentinel GPS Wireless Dog Fence Collar — create an adjustable outdoor boundary for safer yard freedom. No buried wires, rechargeable, outdoor containment training." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2l11 4v9c0 7-5 12-11 15C10 27 5 22 5 15V6z' fill='%232F5D50'/><circle cx='16' cy='14' r='5.5' fill='none' stroke='%23fff' stroke-width='2' stroke-dasharray='2 2.4'/><circle cx='16' cy='14' r='1.8' fill='%23fff'/></svg>" />
+</head>
+<body>
+
+<!-- ===== reusable illustration symbols (finished placeholder art) ===== -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+  <symbol id="pet-dog" viewBox="0 0 220 200">
+    <path d="M52 150 q-26 -6 -22 -40 q14 16 34 26 z" fill="#cf9f59"/>
+    <path d="M48 184 q-10 -86 70 -92 q70 -5 74 46 q4 46 -30 46 z" fill="#e6b96e"/>
+    <ellipse cx="78" cy="150" rx="34" ry="30" fill="#dca857"/>
+    <rect x="96" y="120" width="20" height="66" rx="10" fill="#eec888"/>
+    <rect x="120" y="122" width="20" height="64" rx="10" fill="#e6b96e"/>
+    <ellipse cx="106" cy="185" rx="12" ry="7" fill="#eec888"/>
+    <ellipse cx="130" cy="185" rx="12" ry="7" fill="#e6b96e"/>
+    <path d="M108 128 q4 -44 36 -52 l10 56 z" fill="#eec888"/>
+    <circle cx="158" cy="78" r="32" fill="#eec888"/>
+    <path d="M140 52 q-18 -8 -24 18 q-2 26 22 22 z" fill="#cf9f59"/>
+    <path d="M178 84 q30 0 32 18 q-3 14 -30 9 z" fill="#f4d6a0"/>
+    <circle cx="208" cy="96" r="6" fill="#34271b"/>
+    <path d="M196 108 q6 8 -2 12" stroke="#34271b" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="166" cy="72" r="4" fill="#34271b"/>
+    <path d="M142 104 q20 16 42 4" stroke="#2F5D50" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <rect x="158" y="112" width="16" height="14" rx="4" fill="#2F5D50"/>
+    <circle cx="166" cy="119" r="2.4" fill="#bfe0d4"/>
+  </symbol>
+  <symbol id="boundary" viewBox="0 0 400 160">
+    <ellipse cx="200" cy="80" rx="186" ry="58" fill="rgba(255,255,255,.10)"/>
+    <ellipse cx="200" cy="80" rx="186" ry="58" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="3 11" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="pet-pin" viewBox="0 0 24 24">
+    <path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="#2F5D50"/>
+    <circle cx="12" cy="9" r="2.6" fill="#fff"/>
+  </symbol>
+  <symbol id="pet-collar" viewBox="0 0 200 200">
+    <path d="M36 78 q64 74 128 0" fill="none" stroke="#3a3f46" stroke-width="18" stroke-linecap="round"/>
+    <path d="M36 78 q64 74 128 0" fill="none" stroke="#23272c" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+    <rect x="82" y="104" width="38" height="44" rx="10" fill="#2F5D50"/>
+    <rect x="90" y="112" width="22" height="5" rx="2.5" fill="#bfe0d4" opacity=".7"/>
+    <circle cx="101" cy="130" r="7" fill="#bfe0d4"/>
+  </symbol>
+  <symbol id="pet-box" viewBox="0 0 200 200">
+    <rect x="50" y="40" width="100" height="120" rx="12" fill="#fff" stroke="#DCE5D6" stroke-width="3"/>
+    <rect x="50" y="40" width="100" height="36" rx="12" fill="#2F5D50"/>
+    <rect x="64" y="54" width="48" height="8" rx="4" fill="#bfe0d4"/>
+    <path d="M70 116 q30 30 60 0" fill="none" stroke="#3a3f46" stroke-width="8" stroke-linecap="round"/>
+    <rect x="92" y="122" width="18" height="20" rx="5" fill="#2F5D50"/>
+  </symbol>
+  <symbol id="pet-fence" viewBox="0 0 220 120">
+    <g fill="#cdb89a" stroke="#b39c7d" stroke-width="2">
+      <rect x="10" y="34" width="16" height="82" rx="3"/><rect x="40" y="34" width="16" height="82" rx="3"/><rect x="70" y="34" width="16" height="82" rx="3"/>
+      <rect x="160" y="34" width="16" height="82" rx="3"/><rect x="190" y="34" width="16" height="82" rx="3"/>
+      <rect x="4" y="50" width="92" height="11" rx="3"/><rect x="4" y="86" width="92" height="11" rx="3"/>
+      <rect x="156" y="50" width="60" height="11" rx="3"/><rect x="156" y="86" width="60" height="11" rx="3"/>
+    </g>
+  </symbol>
+  <symbol id="pet-person" viewBox="0 0 80 160">
+    <circle cx="40" cy="22" r="15" fill="#caa97f"/>
+    <path d="M18 150 q-2 -66 22 -68 q24 2 22 68 z" fill="#2F5D50"/>
+    <rect x="20" y="60" width="9" height="46" rx="4" fill="#caa97f" transform="rotate(18 24 60)"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="index.html" class="brand">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M16 2l11 4v9c0 7-5 12-11 15C10 27 5 22 5 15V6z" fill="#2F5D50"/>
+        <circle cx="16" cy="14" r="5.5" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2 2.4"/>
+        <circle cx="16" cy="14" r="1.8" fill="#fff"/>
+      </svg>
+      PetSentinel
+    </a>
+    <nav class="nav-links">
+      <a href="#how">How It Works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="track-order.html">Track My Dog</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="product.html" class="btn btn--primary nav-cta">Shop Now</a>
+      <a href="product.html" class="cart-btn" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+        <span class="cart-count" style="display:none">0</span>
+      </a>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="#how">How It Works</a>
+  <a href="#reviews">Reviews</a>
+  <a href="faq.html">FAQ</a>
+  <a href="track-order.html">Track My Dog</a>
+  <a href="product.html" class="btn btn--primary btn--block">Shop Now</a>
+</div>
+
+<!-- ============ HERO (foggy blend) ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">GPS Wireless Dog Fence · No Wires, No Digging</span>
+      <h1 class="reveal" data-d="1">Keep Your Dog Safely Inside Your Yard — <em>Without Digging or Wires</em></h1>
+      <p class="lead reveal" data-d="2">A GPS-powered wireless fence collar that creates an adjustable outdoor boundary for safer yard freedom.</p>
+      <div class="hero-cta reveal" data-d="3">
+        <a href="product.html" class="btn btn--primary btn--lg">Protect My Dog Now</a>
+        <a href="#how" class="btn btn--ghost btn--lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          See How It Works
+        </a>
+      </div>
+      <div class="hero-sub reveal" data-d="4">
+        <span class="shield"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s7 3 7 9c0 5-3.5 8-7 11-3.5-3-7-6-7-11 0-6 7-9 7-9z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        30-Day Money-Back Guarantee
+      </div>
+      <div class="hero-rating reveal" data-d="4">
+        <span class="hero-avatars"><i></i><i></i><i></i><i></i></span>
+        <span class="stars">★★★★★</span>
+        <span>Loved by owners of escape-prone dogs</span>
+      </div>
+    </div>
+
+    <!-- finished illustrated hero scene: dog on grass + wireless boundary -->
+    <div class="hero-photo reveal" data-d="2">
+      <div class="scene scene--hero">
+        <span class="sun"></span>
+        <div class="ground"></div>
+        <svg class="boundary-ring" viewBox="0 0 400 160"><use href="#boundary"/></svg>
+        <svg class="yard-pin p1" viewBox="0 0 24 24"><use href="#pet-pin"/></svg>
+        <svg class="scene-dog" viewBox="0 0 220 200"><use href="#pet-dog"/></svg>
+        <span class="scene-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg> Sample visual — replace with photo</span>
+      </div>
+      <div class="hero-fade"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST CARD ============ -->
+<div class="wrap trust-card-wrap reveal">
+  <div class="trust-card">
+    <div class="ti"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22l3-9 7-7 5 5-7 7-8 4z"/><path d="M14 6l4-4 2 2-4 4"/></svg></span><b>No Digging Required</b></div>
+    <div class="ti"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-dasharray="2 3"/><circle cx="12" cy="12" r="2.5"/></svg></span><b>Adjustable Boundary</b></div>
+    <div class="ti"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13H11l-1 9 8.5-11H12z"/></svg></span><b>Rechargeable Collar</b></div>
+    <div class="ti"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 16 0"/><rect x="9" y="10" width="6" height="9" rx="3"/></svg></span><b>Outdoor Training</b></div>
+    <div class="ti"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s7 3 7 9c0 5-3.5 8-7 11-3.5-3-7-6-7-11 0-6 7-9 7-9z"/><path d="M9 12l2 2 4-4"/></svg></span><b>30-Day Guarantee</b></div>
+  </div>
+</div>
+
+<!-- ============ PROBLEM / STORY ============ -->
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">The everyday worry</span>
+      <h2>A Gate Left Open Can Turn Into Panic Fast</h2>
+      <p class="lead" style="margin-top:16px">Dogs are fast, curious, and persistent. They run, dig, jump, and wander. PetSentinel helps create a safer outdoor boundary — without digging, wires, or constant worry.</p>
+      <a href="product.html" class="story-link">Give your dog the freedom they deserve
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="split-media reveal" data-d="1">
+      <div class="scene scene--gate" style="height:100%;min-height:380px">
+        <span class="sun"></span>
+        <div class="ground"></div>
+        <svg class="scene-fence" viewBox="0 0 220 120" style="bottom:34%"><use href="#pet-fence"/></svg>
+        <svg class="yard-pin" viewBox="0 0 24 24" style="left:23%;bottom:48%;width:28px"><use href="#pet-pin"/></svg>
+        <svg class="scene-dog" viewBox="0 0 220 200" style="left:62%;bottom:13%;width:38%"><use href="#pet-dog"/></svg>
+        <span class="scene-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg> Sample visual — dog near open gate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section bg-light" id="how">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow reveal">How it works</span>
+      <h2 class="reveal" data-d="1">A Safe Boundary in 5 Simple Steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal" data-d="1">
+        <div class="num"></div>
+        <div class="step-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13H11l-1 9 8.5-11H12z"/></svg></div>
+        <h3>Charge the collar</h3><p>Top it up and it's ready for the yard.</p>
+        <span class="arrow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="step reveal" data-d="2">
+        <div class="num"></div>
+        <div class="step-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-dasharray="2 3"/><circle cx="12" cy="12" r="2.5"/></svg></div>
+        <h3>Set your boundary</h3><p>Choose an adjustable outdoor range.</p>
+        <span class="arrow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="step reveal" data-d="3">
+        <div class="num"></div>
+        <div class="step-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 16 0"/><rect x="9" y="10" width="6" height="8" rx="3"/></svg></div>
+        <h3>Put it on your dog</h3><p>Fit the collar comfortably and head out.</p>
+        <span class="arrow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="step reveal" data-d="4">
+        <div class="num"></div>
+        <div class="step-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+        <h3>Warns near the edge</h3><p>The collar cues your dog as they near the boundary.</p>
+        <span class="arrow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="step reveal" data-d="4">
+        <div class="num"></div>
+        <div class="step-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3>Train for a safe yard</h3><p>With gradual practice your dog learns the safe area.</p>
+      </div>
+    </div>
+    <p class="center muted reveal" style="margin-top:28px;max-width:640px;margin-inline:auto">PetSentinel is a training-support system. Introduce it gradually, start on the lowest effective setting, and train responsibly.</p>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow reveal">Why owners choose it</span>
+      <h2 class="reveal" data-d="1">Designed for Dogs Who Love Freedom</h2>
+    </div>
+    <div class="cards">
+      <div class="card reveal" data-d="1"><div class="card-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22l3-9 7-7 5 5-7 7-8 4z"/><path d="M14 6l4-4 2 2-4 4"/></svg></div><h3>No Buried Wires</h3><p>Skip the digging, trenching, and complicated installations.</p></div>
+      <div class="card reveal" data-d="2"><div class="card-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-dasharray="2 3"/><circle cx="12" cy="12" r="2.5"/></svg></div><h3>Adjustable Boundary</h3><p>Create a flexible outdoor safety zone for your yard.</p></div>
+      <div class="card reveal" data-d="3"><div class="card-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s7 3 7 9c0 5-3.5 8-7 11-3.5-3-7-6-7-11 0-6 7-9 7-9z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Escape Prevention Support</h3><p>Helps train your dog to stay inside the set boundary.</p></div>
+      <div class="card reveal" data-d="1"><div class="card-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13H11l-1 9 8.5-11H12z"/></svg></div><h3>Rechargeable Collar</h3><p>Built for everyday outdoor use without constant battery replacement.</p></div>
+      <div class="card reveal" data-d="2"><div class="card-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 16 0"/><rect x="9" y="10" width="6" height="9" rx="3"/></svg></div><h3>More Yard Freedom</h3><p>Give your dog room to play while reducing escape worry.</p></div>
+      <div class="card reveal" data-d="3"><div class="card-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div><h3>Portable Outdoor Use</h3><p>Helpful for yards, open spaces, farms, camping, and travel (confirm suitable use with supplier).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARISON ============ -->
+<section class="section bg-light">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow reveal">An honest comparison</span>
+      <h2 class="reveal" data-d="1">A Smarter Alternative to Buried Wire Fences</h2>
+      <p class="reveal muted" data-d="2">Buried fences are permanent but need installation. Leashes restrict freedom. PetSentinel is built for flexible outdoor containment training.</p>
+    </div>
+    <div class="compare reveal" data-d="1">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="us">PetSentinel<span class="tag">WIRELESS FENCE</span></th>
+            <th>Buried Wire Fence</th>
+            <th>Regular Leash</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>No digging required</td><td class="us"><span class="yes">✓</span></td><td><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
+          <tr><td>Adjustable boundary</td><td class="us"><span class="yes">✓</span></td><td><span class="no">✕</span></td><td><span class="no">✕</span></td></tr>
+          <tr><td>Portable setup</td><td class="us"><span class="yes">✓</span></td><td><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
+          <tr><td>Helps with escape prevention</td><td class="us"><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="no">✕</span></td></tr>
+          <tr><td>Rechargeable collar</td><td class="us"><span class="yes">✓</span></td><td><span class="no">✕</span></td><td><span class="no">✕</span></td></tr>
+          <tr><td>Outdoor freedom</td><td class="us"><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="no">✕</span></td></tr>
+          <tr><td>Training support</td><td class="us"><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="no">✕</span></td></tr>
+          <tr><td>Good for larger yard areas</td><td class="us"><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="no">✕</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFFER ============ -->
+<section class="section" id="offer">
+  <div class="wrap offer-grid">
+    <div class="product-stage reveal">
+      <div class="scene scene--ivory" style="height:100%">
+        <svg class="scene-collar" viewBox="0 0 200 200"><use href="#pet-collar"/></svg>
+        <span class="scene-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg> Sample visual — collar product shot</span>
+      </div>
+    </div>
+    <div class="reveal" data-d="1">
+      <span class="eyebrow">Launch offer</span>
+      <h2>PetSentinel GPS Wireless Dog Fence Collar</h2>
+      <div class="price-row">
+        <span class="price-now" data-price-now>$99</span>
+        <span class="price-was" data-price-was>$149</span>
+        <span class="save-badge">Save $50 + Free Shipping</span>
+      </div>
+      <p class="muted">One-time purchase. No buried wires. No monthly fees.</p>
+
+      <div class="bundles">
+        <div class="bundle active" data-bundle="1">
+          <span class="radio"></span>
+          <div class="b-main"><b>1 Collar System</b><small>Single dog</small></div>
+          <div class="b-price"><b>$99</b><small>$149</small></div>
+        </div>
+        <div class="bundle" data-bundle="2">
+          <span class="best">BEST VALUE</span>
+          <span class="radio"></span>
+          <div class="b-main"><b>2 Collar Systems</b><small>Save more per collar</small></div>
+          <div class="b-price"><b>$179</b><small>$298</small></div>
+        </div>
+        <div class="bundle" data-bundle="3">
+          <span class="radio"></span>
+          <div class="b-main"><b>3 Collar Systems</b><small>Multi-dog pack</small></div>
+          <div class="b-price"><b>$249</b><small>$447</small></div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:14px;align-items:center;margin-bottom:14px">
+        <div class="qty"><button class="minus" aria-label="Decrease">−</button><input type="text" value="1" readonly /><button class="plus" aria-label="Increase">+</button></div>
+        <span class="muted" data-price-label>1× Collar System</span>
+      </div>
+
+      <div class="offer-actions">
+        <button class="btn btn--primary btn--lg btn--block" data-add="PetSentinel Wireless Fence Collar">Add to Cart — <span data-price-now>$99</span></button>
+        <a href="product.html" class="btn btn--dark btn--block">Buy Now</a>
+      </div>
+
+      <div class="guarantee-line">
+        <span>🛡️ 30-Day Money-Back Guarantee</span>
+        <span>🚚 Free Shipping</span>
+        <span>🔒 Secure Checkout</span>
+      </div>
+      <p class="ship-note">Ships in 1–2 business days · Estimated delivery shown at checkout <em>(supplier shipping time to be confirmed)</em>.</p>
+      <div class="pay-icons">
+        <span class="pay">VISA</span><span class="pay">MC</span><span class="pay">AMEX</span>
+        <span class="pay">PayPal</span><span class="pay">Pay</span><span class="pay">GPay</span><span class="pay">Klarna</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section bg-light" id="reviews">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="reviews-head"><span class="big-stars">★★★★★</span><b>4.9 / 5</b><span class="muted">based on early owner feedback</span></div>
+      <h2 class="reveal" data-d="1">What Dog Parents Are Saying</h2>
+      <p class="reveal muted" data-d="2">Sample reviews shown for layout — replace with real reviews before launch.</p>
+    </div>
+    <div class="review-grid">
+      <div class="review reveal" data-d="1"><span class="r-stars">★★★★★</span><p>"Our dog kept testing the fence line. This gave us a better way to train him safely."</p><div class="r-user"><span class="r-photo"></span><div><b>Sarah M.</b><small>Dog parent</small></div></div></div>
+      <div class="review reveal" data-d="2"><span class="r-stars">★★★★★</span><p>"I love that we didn't have to dig up the yard."</p><div class="r-user"><span class="r-photo"></span><div><b>James T.</b><small>Dog parent</small></div></div></div>
+      <div class="review reveal" data-d="3"><span class="r-stars">★★★★★</span><p>"Great option for giving our dog more outdoor freedom."</p><div class="r-user"><span class="r-photo"></span><div><b>Diane R.</b><small>Dog parent</small></div></div></div>
+      <div class="review reveal" data-d="1"><span class="r-stars">★★★★★</span><p>"The boundary setup was much easier than I expected."</p><div class="r-user"><span class="r-photo"></span><div><b>Marcus L.</b><small>Dog parent</small></div></div></div>
+      <div class="review reveal" data-d="2"><span class="r-stars">★★★★★</span><p>"We started slow on the lowest setting and our pup picked up the boundary quickly."</p><div class="r-user"><span class="r-photo"></span><div><b>Priya K.</b><small>Dog parent</small></div></div></div>
+      <div class="review reveal" data-d="3"><span class="r-stars">★★★★★</span><p>"Being able to adjust the range for our yard shape made all the difference."</p><div class="r-user"><span class="r-photo"></span><div><b>Tom B.</b><small>Dog parent</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow reveal">Questions, answered</span>
+      <h2 class="reveal" data-d="1">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">Is this a live GPS tracker? <span class="pm">+</span></button><div class="faq-a"><div>No. PetSentinel is a GPS wireless fence collar system designed for outdoor boundary training. It is not a live phone-map tracking device unless the supplier confirms app tracking.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Does it need buried wires? <span class="pm">+</span></button><div class="faq-a"><div>No buried wires are required. The system is designed to create an adjustable wireless outdoor boundary.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Does it shock the dog? <span class="pm">+</span></button><div class="faq-a"><div>Depending on the model, the collar may include warning, vibration, and correction modes. Owners should start gradually, use the lowest effective setting, and train responsibly.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Is training required? <span class="pm">+</span></button><div class="faq-a"><div>Yes. This is a training-support system. Dogs should be introduced gradually so they learn the safe boundary area.</div></div></div>
+      <div class="faq-item"><button class="faq-q">What is the range? <span class="pm">+</span></button><div class="faq-a"><div>The collar supports an adjustable outdoor boundary range. The exact range will be confirmed on the product page.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Is it waterproof? <span class="pm">+</span></button><div class="faq-a"><div>This collar is designed for outdoor use. Water-resistance may vary by model — we'll confirm the exact rating on the product page.</div></div></div>
+      <div class="faq-item"><button class="faq-q">What dog sizes does it fit? <span class="pm">+</span></button><div class="faq-a"><div>Recommended neck size and weight range will be confirmed on the product page so you can pick the right setup.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Can I use it indoors? <span class="pm">+</span></button><div class="faq-a"><div>This product is designed for outdoor boundary use.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Can I use it for multiple dogs? <span class="pm">+</span></button><div class="faq-a"><div>Yes, if additional compatible collars are available. Final multi-dog compatibility will be confirmed with the supplier.</div></div></div>
+      <div class="faq-item"><button class="faq-q">What is the return policy? <span class="pm">+</span></button><div class="faq-a"><div>Every order is backed by our 30-day money-back guarantee. See our <a href="return-policy.html">Return Policy</a>.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="section final-cta">
+  <div class="wrap">
+    <span class="eyebrow reveal">Freedom without the fear</span>
+    <h2 class="reveal" data-d="1">Give Your Dog Freedom Without the Fear</h2>
+    <p class="reveal" data-d="2">Create a safer outdoor boundary without digging, wires, or constant worry.</p>
+    <a href="product.html" class="btn btn--primary btn--lg reveal" data-d="3">Protect My Dog Now</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="brand">
+          <svg class="logo-mark" viewBox="0 0 32 32" fill="none"><path d="M16 2l11 4v9c0 7-5 12-11 15C10 27 5 22 5 15V6z" fill="#2F5D50"/><circle cx="16" cy="14" r="5.5" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2 2.4"/><circle cx="16" cy="14" r="1.8" fill="#fff"/></svg>
+          PetSentinel
+        </div>
+        <p>GPS wireless fence collars for safer yard freedom — no buried wires, no digging, just an adjustable boundary and responsible training.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <a href="product.html">Wireless Fence Collar</a>
+        <a href="product.html">Multi-Dog Packs</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+        <a href="track-order.html">Track Order</a>
+      </div>
+      <div class="footer-col">
+        <h5>Policies</h5>
+        <a href="shipping-policy.html">Shipping Policy</a>
+        <a href="return-policy.html">Return Policy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PetSentinel. All rights reserved.</span>
+      <span>Safer Yards. Happier Dogs.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
